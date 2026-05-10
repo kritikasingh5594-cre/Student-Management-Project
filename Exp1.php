@@ -1,0 +1,9 @@
+<?php
+$x=10;
+if(x>=9){
+    echo"true";
+}
+else{
+    echo"false";
+}
+?>
